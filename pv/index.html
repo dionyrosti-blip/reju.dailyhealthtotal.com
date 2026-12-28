@@ -60,6 +60,21 @@
     <a href="https://velnuky.com/policies/terms-of-service">Nutzungsbedingungen</a>
     <a href="mailto:kontakt@velnuky.com">Kontakt</a>
   </nav><p>Anzeige von D&amp;J DIGITAL, LLC · 7345 W Sand Lake Road, Ste 210 Office 4278, Orlando, FL 32819, USA</p></div></footer>
-</body>
+<script id="rejuva-attribution-links">
+(function () {
+  var allowed = /^(tblci|utm_source|utm_medium|utm_campaign|utm_content|utm_term|campaign_id|creative_id|site_id|placement)$/i;
+  var source = new URLSearchParams(window.location.search);
+  var attribution = new URLSearchParams();
+  source.forEach(function (value, key) {
+    if (allowed.test(key) && value) attribution.set(key, value);
+  });
+  if (!attribution.toString()) return;
+  document.querySelectorAll('a[href*="velnuky.com/products/rejuvacare-schulter-massagegeraet"]').forEach(function (link) {
+    var target = new URL(link.href);
+    attribution.forEach(function (value, key) { target.searchParams.set(key, value); });
+    link.href = target.toString();
+  });
+})();
+</script></body>
 </html>
 
